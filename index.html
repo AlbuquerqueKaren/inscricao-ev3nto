@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscrição para Evento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Inscreva-se no Ev3nto</h1>
+
+  <form id="form-inscricao">
+    <label for="nome">Nome e Sobrenome:</label>
+    <input type="text" id="nome" required  placeholder="Karen Albuquerque">
+
+    <label for="email">E-mail:</label>
+    <input type="email" id="email" placeholder="exemplo@gmail.com" >
+
+    <button type="submit">Inscrever</button>
+  </form>
+
+  <h2>Lista de Inscritos:</h2>
+  <ul id="lista-inscritos"></ul>
+
+  <script src="event-list.js"></script>
+</body>
+</html>
